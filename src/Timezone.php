@@ -33,7 +33,7 @@ final class Timezone
      * List of groups to include/exclude in the timezone list. An empty array
      * indicates all groups should be included.
      *
-     * @var list<string>
+     * @var array<int, string>
      */
     private array $activeGroups = [];
 
@@ -136,7 +136,7 @@ final class Timezone
     /**
      * Sets the filter to include only the specified continent/group names.
      *
-     * @param list<string> $groups The continent/group names to include.
+     * @param array<int, string> $groups The continent/group names to include.
      */
     public function onlyGroups(array $groups): self
     {
@@ -148,7 +148,7 @@ final class Timezone
     /**
      * Sets the filter to exclude the specified continent/group names.
      *
-     * @param list<string> $groups The continent/group names to exclude
+     * @param array<int, string> $groups The continent/group names to exclude
      */
     public function excludeGroups(array $groups): self
     {
